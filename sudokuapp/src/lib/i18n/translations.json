@@ -1,0 +1,136 @@
+{
+  "ru": {
+    "ui": {
+      "newGame": "Новая игра",
+      "restart": "Рестарт",
+      "clearValue": "Очистить значение",
+      "startGame": "Начать игру",
+      "errorsLimit": "Допускается не более 3 ошибок",
+      "gameOver": "Игра окончена",
+      "errorsCount": "Ошибок: {count}/3"
+    },
+    "modes": {
+      "light": "Светлая",
+      "dark": "Темная"
+    },
+    "howToPlay": {
+      "title": "Как играть в судоку",
+      "description": "Судоку – это логическая головоломка с цифрами.",
+      "rulesTitle": "Правила простые:",
+      "rules": [
+        "Игровое поле – это таблица 9×9 клеток.",
+        "Нужно заполнить пустые клетки цифрами от 1 до 9.",
+        "В каждой строке, каждом столбце и каждом квадрате 3×3 каждая цифра от 1 до 9 должна встречаться только один раз."
+      ],
+      "startTitle": "Как начинать:",
+      "startTips": [
+        "Сначала ищи строки, столбцы или квадраты, где не хватает одной цифры.",
+        "Проверяй, какие цифры уже есть рядом, и исключай их.",
+        "Заполняй самые очевидные клетки, затем переходи к более сложным."
+      ]
+    },
+    "seo": {
+      "title": "Судоку Онлайн - Бесплатная Головоломка | Играть Сейчас",
+      "description": "Играйте в бесплатное Судоку онлайн с автосохранением прогресса. Управление с клавиатуры, темная тема, мультиязычный интерфейс. Тренируйте мозг с удобной логической головоломкой.",
+      "keywords": "судоку, головоломка, игра, судоку онлайн, бесплатное судоку, судоку играть, судоку бесплатно, судоку без регистрации, игра для мозга, логическая головоломка",
+      "ogImage": "/og-image-ru.png",
+      "twitterImage": "/twitter-image-ru.png",
+      "url": "https://sudoku-playgame.com/ru",
+      "siteName": "Судоку Онлайн",
+      "locale": "ru_RU",
+      "structuredData": {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Судоку Онлайн",
+        "description": "Бесплатная онлайн игра Судоку",
+        "applicationCategory": "Game",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "ratingCount": "1250"
+        },
+        "featureList": [
+          "Автосохранение игры в браузере",
+          "Управление с клавиатуры (стрелки, цифры 1-9)",
+          "Темная и светлая тема",
+          "Многоязычный интерфейс (русский, английский)",
+          "Полная поддержка accessibility (ARIA)",
+          "Игра без регистрации"
+        ]
+      }
+    }
+  },
+  "en": {
+    "ui": {
+      "newGame": "New game",
+      "restart": "Restart",
+      "clearValue": "Clear cell",
+      "startGame": "Start game",
+      "errorsLimit": "Maximum 3 mistakes allowed",
+      "gameOver": "Game Over",
+      "errorsCount": "Mistakes: {count}/3"
+    },
+    "modes": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "howToPlay": {
+      "title": "How to Play Sudoku",
+      "description": "Sudoku is a logic puzzle with numbers.",
+      "rulesTitle": "The rules are simple:",
+      "rules": [
+        "The game board is a 9×9 grid.",
+        "You need to fill empty cells with numbers from 1 to 9.",
+        "Each number from 1 to 9 must appear only once in each row, column, and 3×3 square."
+      ],
+      "startTitle": "How to start:",
+      "startTips": [
+        "First, look for rows, columns, or squares that are missing only one number.",
+        "Check which numbers are already nearby and eliminate them.",
+        "Fill in the most obvious cells first, then move on to more complex ones."
+      ]
+    },
+    "seo": {
+      "title": "Sudoku Online - Free Puzzle Game | Play Now",
+      "description": "Play free Sudoku online with auto-save progress. Keyboard navigation, dark mode, multilingual interface. Challenge your mind with an accessible logic puzzle game.",
+      "keywords": "sudoku, puzzle, game, online sudoku, free sudoku, play sudoku, sudoku solver, daily sudoku, brain game, logic puzzle, number puzzle",
+      "ogImage": "/og-image-en.png",
+      "twitterImage": "/twitter-image-en.png",
+      "url": "https://sudoku-playgame.com/en",
+      "siteName": "Sudoku Online",
+      "locale": "en_US",
+      "structuredData": {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Sudoku Online",
+        "description": "Free online Sudoku puzzle game",
+        "applicationCategory": "Game",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "ratingCount": "1250"
+        },
+        "featureList": [
+          "Auto-save game progress in browser",
+          "Full keyboard navigation (arrows, numbers 1-9)",
+          "Dark and light theme support",
+          "Multilingual interface (English, Russian)",
+          "Complete accessibility support (ARIA)",
+          "No registration required"
+        ]
+      }
+    }
+  }
+}

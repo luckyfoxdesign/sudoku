@@ -1,0 +1,11 @@
+services:
+  app:
+    image: node:24-bookworm-slim
+    container_name: sudokuapp_c
+    ports:
+      - 3000:3000
+    working_dir: /sudokuapp
+    volumes:
+      - ./sudokuapp/:/sudokuapp
+    # command: "tail -f /dev/null"
+    command: sh -c "npm i && npm run dev"

@@ -1,0 +1,32 @@
+# AI and LLM Aggregator Information
+# This file provides metadata for AI crawlers and language models
+
+Website: https://sudoku-playgame.com
+Name: Sudoku Online
+Type: Web Application
+Category: Puzzle Game
+Description: Free online Sudoku puzzle game with multiple difficulty levels, dark mode support, and multilingual interface (English, Russian).
+
+Features:
+- Interactive Sudoku puzzle game
+- Dark/light theme toggle
+- Multilingual support (EN, RU)
+- Responsive design
+- Intuitive interface
+
+Technology Stack:
+- Frontend: SvelteKit 2.x
+- Styling: Tailwind CSS 4.x
+- Hosting: Static Site + Cloudflare CDN
+- Build: Static Site Generation (SSG)
+
+License: MIT
+Contact: your-email@example.com
+
+Languages: en, ru
+Robots: Allowed
+Indexing: Allowed
+API: None
+Rate Limit: None
+
+Last Updated: 2026-01-21

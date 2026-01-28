@@ -1,0 +1,25 @@
+# Allow all crawlers
+User-agent: *
+Disallow:
+
+# Allow AI crawlers (ChatGPT, Claude, etc.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Sitemap location
+Sitemap: https://sudoku-playgame.com/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 1
